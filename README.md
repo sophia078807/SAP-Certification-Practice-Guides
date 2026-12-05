@@ -12,6 +12,9 @@ Welcome to the master directory for SAP exam preparation. Choose your module bel
 - [C_RISME_2511: RISE with SAP Methodology Scenario Questions](C_RISME_2511.md)
 - [C_TS470: SAP S/4HANA Cloud Private Edition, Service Study Guide](C_TS470.md)
 
+## SAP Activate & Project Management
+- [C_ACT_2604: Project Manager - SAP Activate AI Roleplay Scenario Questions](C_ACT.md)
+
 ## SAP Supply Chain Management (SCM)
 - [C_IBP_2608: SAP Integrated Business Planning Study Guide](C_IBP_2608.md)
 
