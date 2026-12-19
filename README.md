@@ -18,6 +18,7 @@ Welcome to the master directory for SAP exam preparation. Choose your module bel
 
 ## SAP Supply Chain Management (SCM)
 - [C_IBP_2608: SAP Integrated Business Planning Study Guide](C_IBP_2608.md)
+- [C_BCSBN_2606: Positioning SAP Supply Chain Management Solutions AI Roleplay Interview Scenario](C_BCSBN.md)
 
 ## SAP Analytics & Data Warehousing
 - [E_BW4HE_2601: SAP BW/4HANA Delta Study Guide](E_BW4HE_2601.md)
