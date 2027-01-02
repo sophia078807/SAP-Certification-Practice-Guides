@@ -8,6 +8,7 @@ Welcome to the master directory for SAP exam preparation. Choose your module bel
 - [C_HRHPC_2607: SAP C_HRHPC Exam Topics](C_HRHPC_2607.md)
 - [C_THR86: Active-Recall Flashcards for the 2-Hour Scenario Exam](C_THR86.md)
 - [C_THR83_2611: SAP SuccessFactors Recruiting (Recruiter Experience) Scenario Questions](C_THR83.md)
+- [C_THR85: SAP SuccessFactors Succession Management Revision Notes](C_THR85.md)
 
 ## SAP S/4HANA Cloud
 - [C_RISME_2511: RISE with SAP Methodology Scenario Questions](C_RISME_2511.md)
